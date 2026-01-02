@@ -1,21 +1,3 @@
-Attribute VB_Name = "FlagModule"
-' Module: modHidden
-Option Explicit
-
-Private arr As Variant   ' <-- changed from () As Integer
-
-Private Sub InitFlag()
-    arr = Array(70, 76, 65, 71, 123, 85, 83, 67, 66, 95, 86, 66, 65, 95, 49, 50, 51, 52, 125)
-End Sub
-
-Public Function GetHiddenFlag() As String
-    Dim i As Long
-    Dim s As String
-    
-    InitFlag
-    For i = LBound(arr) To UBound(arr)
-        s = s & Chr$(arr(i))
-    Next i
-    GetHiddenFlag = s
-End Function
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:4a72519f253723396a0fb55f4b82f9b7131320b96a93823821a1c8a4591c46e5
+size 489

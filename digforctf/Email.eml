@@ -1,17 +1,3 @@
-From: "USCB IT Support" <realuscbitsupport@example.com>
-To: victimstudent@example.com
-Subject: Password Reset Required
-Date: Tue, 18 Nov 2025 10:23:45 -0500
-MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="----12345BOUNDARY"
-
-------12345BOUNDARY
-Content-Type: text/plain; charset="UTF-8"
-X-Internal-Tracking: FLAG{EMAIL_HEADER}
-
-Hello,
-
-yor password has expire soon. Pls log to update.
-
-Regrds,
-Real USCB IT Support
+version https://git-lfs.github.com/spec/v1
+oid sha256:ad6cd132cd275251a0647bd5f995d936994e6d5987ef275b1fb8efe077a15ed2
+size 443
